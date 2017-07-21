@@ -1,0 +1,2 @@
+Welcome to the Escape Game rolling 17
+             Escape Game rolling 17 is the game that would help you to think a little longer on how to escape in between mountain . it's a small easy addictive point and click game that you would enjoy, pick up objects like skull and search for hidden objects, meanwhile solve puzzles and use your memory to break codes, finally break open the hill and get it rolling, All the best 
